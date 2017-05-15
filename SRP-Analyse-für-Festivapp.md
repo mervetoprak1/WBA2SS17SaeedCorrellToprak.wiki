@@ -10,6 +10,7 @@ Der Dienstgeber löscht bereits stattgefundene Festivals selbst.
 
 Der Dienstgeber erstellt für jedes Festival eine Liste der bekanntesten Künstler die auf dieses Festival kommen, die später für die Hörbeispiele verwendet werden.
 
+
 **der Dienstnutzer:**
 
 Der Dienstnutzer stellt über Google Maps die Route zum Festival zur Verfügung.
