@@ -1,4 +1,4 @@
-# WBA2SS17SaeedCorrellToprak - Deliverable
+
 
 **Projektidee:** Festivapp
 
