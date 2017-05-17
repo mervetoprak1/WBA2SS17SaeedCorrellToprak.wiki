@@ -41,7 +41,7 @@ http://wiki.openstreetmap.org/wiki/API_v0.6
 (Quelle: http://wiki.osmfoundation.org/wiki/Main_Page, Letzter Aufruf 7.3.2017) 
 
 
-_Abrufen von Kartendaten durch Begrenzung der Box:_ GET /api/0.6/map
+**_Abrufen von Kartendaten durch Begrenzung der Box:_** GET /api/0.6/map
 Der Befehl gibt aus:
 - Alle Knoten in einer gegebenen Begrenzungsbox und alle Beziehungen, die auf sie verweisen.
 - Alle Wege, die auf mindestens einen Knoten innerhalb eines gegebenen Bounding-Box verweisen und Beziehungen, die auf die Wege verweisen und alle Knoten außerhalb der Begrenzungsbox, welches die Wege verweisen können
@@ -54,7 +54,7 @@ http://api.openstreetmap.org/api/0.6/pmap?bbox=-
 0.65094,51.312159,0.374908,51.669148
 liefert Daten rund um das Schokoladenmuseum in Köln.
 
-_Abrufen von Notizdaten durch bounding box:_ GET /api/0.6/notes
+**_Abrufen von Notizdaten durch bounding box:_ **GET /api/0.6/notes
 
 Gibt die vorhandenen Notizen in der angegebenen Begrenzungsbox zurück. Die Notizen werden nach Änderungsdatum sortiert, die letzte Änderung wird zuerst sein. Die Liste der Notizen kann in mehreren verschiedene Formen zurückgegeben werden
 (z. B. als ausführbares JavaScript, XML, RSS, json und GPX), je nach Datei-Erweiterung. 
@@ -69,7 +69,7 @@ Z.B.
 http://api.openstreetmap.org/api/0.6/notes?bbox=-
 0.65094,51.312159,0.374908,51.669148
 
-_Update_: PUT /api/0.6/[node|way|relation]/#id
+**_Update_:** PUT /api/0.6/[node|way|relation]/#id
 Aktualisiert Daten aus einem bereits vorhandenen Element. Eine vollständige Darstellung von dem Element, wie es nach dem Update sein sollte, muss bereitgestellt werden.
 Alle Tags, Weg-Knoten refs und Beziehungsmitglieder, die unverändert bleiben, müssen auch im Update sein. Eine Versionsnummer muss ebenso zur Verfügung stehen.
 
