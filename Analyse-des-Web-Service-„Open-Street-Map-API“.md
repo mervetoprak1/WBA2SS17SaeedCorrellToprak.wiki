@@ -15,9 +15,9 @@ Eine Datenbank mit geographischen Daten, die unter einer freien Lizenz (Open Dat
 Jeder Knoten umfasst mindestens eine ID-Nummer und ein Koordinatenpaar.
 • Ein way (Weg) ist eine geordnete Liste von zwischen 2 und 2.000 Knoten, die eine Polylinie definieren. Wege stellen lineare Merkmale wie Flüsse und Straßen dar.
 • Eine Beziehung ist eine Mehrzweck-Datenstruktur und dient zur Dokumentation einer Beziehung zwischen zwei oder mehreren Datenelementen (Knoten, Wege und/oder andere Beziehungen). Beispiele:
-    • Eine route relation (Streckenrelation): listet die Wege auf, die eine große (nummerierte) Autobahn, eine Radroute oder eine Busroute bilden
-    • Eine turn restriction (Umdrehung): sagt, dass man nicht von einem Weg in einen anderen Weg wenden kann
-    • Ein Multipolygon: beschreibt Flächen (deren Grenze der "äußere Weg" ist) mit Löchern (die
+    - Eine route relation (Streckenrelation): listet die Wege auf, die eine große (nummerierte) Autobahn, eine Radroute oder eine Busroute bilden
+    - Eine turn restriction (Umdrehung): sagt, dass man nicht von einem Weg in einen anderen Weg wenden kann
+    - Ein Multipolygon: beschreibt Flächen (deren Grenze der "äußere Weg" ist) mit Löchern (die
 "Innere Wege")
 
 
