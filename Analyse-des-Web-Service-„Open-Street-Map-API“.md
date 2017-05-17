@@ -18,12 +18,11 @@ Jeder Knoten umfasst mindestens eine ID-Nummer und ein Koordinatenpaar.
 
 • Eine Beziehung ist eine Mehrzweck-Datenstruktur und dient zur Dokumentation einer Beziehung zwischen zwei oder mehreren Datenelementen (Knoten, Wege und/oder andere Beziehungen). Beispiele:
 
-    - Eine route relation (Streckenrelation): listet die Wege auf, die eine große (nummerierte) Autobahn, eine Radroute oder eine Busroute bilden
+- Eine route relation (Streckenrelation): listet die Wege auf, die eine große (nummerierte) Autobahn, eine Radroute oder eine Busroute bilden
 
-    - Eine turn restriction (Umdrehung): sagt, dass man nicht von einem Weg in einen anderen Weg wenden kann
+- Eine turn restriction (Umdrehung): sagt, dass man nicht von einem Weg in einen anderen Weg wenden kann
 
-    - Ein Multipolygon: beschreibt Flächen (deren Grenze der "äußere Weg" ist) mit Löchern (die
-"Innere Wege")
+- Ein Multipolygon: beschreibt Flächen (deren Grenze der "äußere Weg" ist) mit Löchern (die "Innere Wege")
 
 
 ### Was sind wesentliche Elemente des Vertrages: z.B. Kosten, Datenschutz, Nutzungsrechte?
