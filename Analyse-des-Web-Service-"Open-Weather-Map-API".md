@@ -11,19 +11,20 @@ OpenWeatherMap ist ein Online-Dienst, der eine frei nutzbare Programmierschnitts
 Für den Zugriff auf freie Wetterdaten, Wettervorhersagen, sowie Wetterkarten mit Informationen über Wolken, Windgeschwindigkeiten und Luftdruck wird eine freie API wird zur Verfügung gestellt. Es werden auch kostenpflichtige Service Level angeboten. Alle Wetterdaten können im JSON-, XML- oder HTML-Format bezogen werden.
 
 ### Was sind die wesentlichen Elemente des Domänenmodells?
-• Ein node (Knoten) repräsentiert einen bestimmten Punkt auf der Erdoberfläche, der durch seine Breite und Länge definiert ist.
-Jeder Knoten umfasst mindestens eine ID-Nummer und ein Koordinatenpaar.
-
-• Ein way (Weg) ist eine geordnete Liste von zwischen 2 und 2.000 Knoten, die eine Polylinie definieren. Wege stellen lineare Merkmale wie Flüsse und Straßen dar.
-
-• Eine Beziehung ist eine Mehrzweck-Datenstruktur und dient zur Dokumentation einer Beziehung zwischen zwei oder mehreren Datenelementen (Knoten, Wege und/oder andere Beziehungen). Beispiele:
-
-- Eine route relation (Streckenrelation): listet die Wege auf, die eine große (nummerierte) Autobahn, eine Radroute oder eine Busroute bilden
-
-- Eine turn restriction (Umdrehung): sagt, dass man nicht von einem Weg in einen anderen Weg wenden kann
-
-- Ein Multipolygon: beschreibt Flächen (deren Grenze der "äußere Weg" ist) mit Löchern (die "Innere Wege")
-
+• Stadtname
+• Länderabkürzung
+• Temperatur
+• Wetterbeschreibung
+• Uhrzeit & Datum
+• Windgeschwindigkeit
+• Bewölktheit
+• Luftdruck
+• Luftfeuchtigkeit
+• Niederschlag
+• Windrichtung
+• Tagesregenmenge
+• Sonnenaufgang & Sonnenuntergang
+• Geographische Koordinaten
 
 ### Was sind wesentliche Elemente des Vertrages: z.B. Kosten, Datenschutz, Nutzungsrechte?
 Im höchsten und teuersten Service Level werden die Daten minütlich aktualisiert und alle zwei Stunden für die kostenlose API.
