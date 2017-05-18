@@ -12,18 +12,31 @@ Für den Zugriff auf freie Wetterdaten, Wettervorhersagen, sowie Wetterkarten mi
 
 ### Was sind die wesentlichen Elemente des Domänenmodells?
 • Stadtname
+
 • Länderabkürzung
+
 • Temperatur
+
 • Wetterbeschreibung
+
 • Uhrzeit & Datum
+
 • Windgeschwindigkeit
+
 • Bewölktheit
+
 • Luftdruck
+
 • Luftfeuchtigkeit
+
 • Niederschlag
+
 • Windrichtung
+
 • Tagesregenmenge
+
 • Sonnenaufgang & Sonnenuntergang
+
 • Geographische Koordinaten
 
 ### Was sind wesentliche Elemente des Vertrages: z.B. Kosten, Datenschutz, Nutzungsrechte?
