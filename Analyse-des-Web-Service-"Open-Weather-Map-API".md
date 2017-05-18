@@ -47,12 +47,12 @@ Die Daten des OpenWeatherMap-Projekts werden unter Creative-Commons-Attribution-
 ### URIs für Dokumentation und Endpunkt:
 
 Endpunkt:  
-http://api.openstreetmap.org/
-Dokumentation: 
-http://wiki.openstreetmap.org/wiki/API_v0.6
+http://api.openweathermap.org
+Dokumentation:
+https://de.wikipedia.org/wiki/OpenWeatherMap#API 
 
 ### Detailliertere Beschreibung von einigen zentralen Funktionen des Service:
-(Quelle: http://wiki.osmfoundation.org/wiki/Main_Page, Letzter Aufruf 7.3.2017) 
+https://blog.okfn.org/2013/06/18/opening-the-weather-part-1/
 
 
 **_Abrufen von Kartendaten durch Begrenzung der Box:_** GET /api/0.6/map
