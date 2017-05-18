@@ -48,6 +48,7 @@ Die Daten des OpenWeatherMap-Projekts werden unter Creative-Commons-Attribution-
 
 Endpunkt:  
 http://api.openweathermap.org
+
 Dokumentation:
 https://de.wikipedia.org/wiki/OpenWeatherMap#API 
 
