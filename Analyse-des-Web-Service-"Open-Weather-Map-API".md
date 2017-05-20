@@ -56,37 +56,17 @@ https://de.wikipedia.org/wiki/OpenWeatherMap#API
 https://blog.okfn.org/2013/06/18/opening-the-weather-part-1/
 
 
-**_Abrufen von Kartendaten durch Begrenzung der Box:_** GET /api/0.6/map
-Der Befehl gibt aus:
-- Alle Knoten in einer gegebenen Begrenzungsbox und alle Beziehungen, die auf sie verweisen.
-- Alle Wege, die auf mindestens einen Knoten innerhalb eines gegebenen Bounding-Box verweisen und Beziehungen, die auf die Wege verweisen und alle Knoten außerhalb der Begrenzungsbox, welches die Wege verweisen können
-- Alle Beziehungen, die auf einen der Knoten, Wege oder Relationen Bezug nehmen, die aufgrund der obigen Regeln enthalten sind.
-(Gilt nicht rekursiv, siehe Erläuterung unten.)
+**_Benötigter API Key für Openweathermap Zugang:_** 
 
-GET /api/0.6/map?bbox=left,bottom,right,top
-Z.B. 
-http://api.openstreetmap.org/api/0.6/pmap?bbox=-
-0.65094,51.312159,0.374908,51.669148
-liefert Daten rund um das Schokoladenmuseum in Köln.
+_API call:_
 
-**_Abrufen von Notizdaten durch bounding box:_ **GET /api/0.6/notes
+http://api.openweathermap.org/data/2.5/forecast?id=524901&APPID={APIKEY}
 
-Gibt die vorhandenen Notizen in der angegebenen Begrenzungsbox zurück. Die Notizen werden nach Änderungsdatum sortiert, die letzte Änderung wird zuerst sein. Die Liste der Notizen kann in mehreren verschiedene Formen zurückgegeben werden
-(z. B. als ausführbares JavaScript, XML, RSS, json und GPX), je nach Datei-Erweiterung. 
+_Parameters:_
+
+APPID {APIKEY} ist eigener API key 
 
 
-URL: http://api.openstreetmap.org/api/0.6/notes?
-bbox=left,bottom,right,top (example)
+_Beispiel API call:_
 
-Return type: application/xml 
-
-Z.B. 
-http://api.openstreetmap.org/api/0.6/notes?bbox=-
-0.65094,51.312159,0.374908,51.669148
-
-**_Update_:** PUT /api/0.6/[node|way|relation]/#id
-Aktualisiert Daten aus einem bereits vorhandenen Element. Eine vollständige Darstellung von dem Element, wie es nach dem Update sein sollte, muss bereitgestellt werden.
-Alle Tags, Weg-Knoten refs und Beziehungsmitglieder, die unverändert bleiben, müssen auch im Update sein. Eine Versionsnummer muss ebenso zur Verfügung stehen.
-
-Response (Antwort)
-Gibt die neue Versionsnummer mit einem Inhaltstyp von Text / Ebene zurück.
+http://api.openweathermap.org/data/2.5/forecast?id=524901&APPID=1111111111 
