@@ -56,6 +56,7 @@ https://de.wikipedia.org/wiki/OpenWeatherMap#API
 https://blog.okfn.org/2013/06/18/opening-the-weather-part-1/
 
 
+
 **_Benötigter API Key für Openweathermap Zugang:_** 
 
 _API call:_
