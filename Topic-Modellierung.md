@@ -1,4 +1,4 @@
-Topic Festival
+#Topic Festival
 Es gibt eine Liste aller Festivals. Ein User kann ein Festival markieren, zu seiner persönlichen Liste hinzufügen oder davon löschen.
 
 Topic Wetter
