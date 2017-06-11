@@ -1,18 +1,18 @@
 ### Topic Festival
 Es gibt eine Liste aller Festivals. Ein User kann ein Festival markieren, zu seiner persönlichen Liste hinzufügen oder davon löschen.
-**Dienstnutzer**
+**Dienstnutzer:**
 festival/festival_id
 
 
 ### Topic User
-Ein User kann sich regristrieren um eine eigene Festivalliste zu erstellen zu der er Festivals hinzufügen kann.
-**Dienstnutzer**
+Ein User kann sich registrieren um eine eigene Festivalliste zu erstellen zu der er Festivals hinzufügen kann.
+**Dienstnutzer:**
 user/user_id
 user/festival_id
 
 ### Topic Wetter
 Ein User kann zu dem Zeitraum in dem das Festival stattfindet das dortige Wetter abfragen.
-**Dienstnutzer**
+**Dienstnutzer:**
 openweathermap/festival_id
 
 ### Topic Weg
