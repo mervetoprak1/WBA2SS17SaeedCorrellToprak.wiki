@@ -12,10 +12,10 @@ Ein User kann sich registrieren um eine eigene Festivalliste zu erstellen zu der
 
 ### Topic Wetter
 Ein User kann zu dem Zeitraum in dem das Festival stattfindet das dortige Wetter abfragen.
-**Pub:** openweathermap, openweathermap/festival_id
+* **Pub:** openweathermap, openweathermap/festival_id
 
 
 ### Topic Weg
 Ein User kann sich die Route zu einem Festival berechnen lassen.
-**Pub:** openstreetmap, openstreetmap/festival_id
+* **Pub:** openstreetmap, openstreetmap/festival_id
 
