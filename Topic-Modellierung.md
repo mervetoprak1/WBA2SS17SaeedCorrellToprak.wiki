@@ -17,6 +17,6 @@ openweathermap/festival_id
 
 ### Topic Weg
 Ein User kann sich die Route zu einem Festival berechnen lassen.
-# Dienstnutzer
+**Dienstnutzer:**
 openstreetmap/festival_id
 
