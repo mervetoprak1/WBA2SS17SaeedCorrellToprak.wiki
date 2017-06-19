@@ -5,7 +5,7 @@ Es können einzelne Festivals und eine Liste aller Festivals angesehen werden. D
 * **Sub:** openstreetmap, festival/festival_id/openweathermap
 
 ### Topic Genre
-Ein User kann Festivals die von einem gewissen Genre sind folgen. Sobald ein neues >Festival von diesem Genre hinzugefügt wird, wird dies dem User mitgeteilt.
+Ein User kann Festivals die von einem gewissen Genre sind folgen. Sobald ein neues Festival von diesem Genre hinzugefügt wird, wird dies dem User mitgeteilt.
 * **Pub:** festival/festival_genre
 * **Sub:** festival/festival_genre
 
